@@ -1217,6 +1217,7 @@ Available for MacOS, Linux, & Windows<br>
 | [Calc Generator](https://fpece.com/calc-generator) | Tool for easily creating precise Calc() CSS functions |
 | [Scrollbar.app](https://scrollbar.app) | Simple online editor for creating custom CSS scrollbars |
 | [GrapesJS](https://grapesjs.com/) | Open-source, multi-purpose, Web Builder Framework which combines different tools and features with the goal to help you (or users of your application) to build HTML templates without any knowledge of coding. |
+| [DevUtility Hub](https://www.devutilityhub.me/) | A privacy-first, offline-capable suite of 165+ developer tools including CSS generators, color converters, image encoders, and JSON formatters. |
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
